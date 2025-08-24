@@ -45,7 +45,7 @@ export default function App() {
       margin: 0.3,
       filename: 'resume.pdf',
       image: { type: 'jpeg', quality: 0.98 },
-      html2canvas: { scale: 1.3, useCORS: true },
+      html2canvas: { scale: 4, useCORS: true },
       jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait', compress: true },
       pagebreak: { mode: ['avoid-all'] }
     };
